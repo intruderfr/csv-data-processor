@@ -1,0 +1,53 @@
+{
+  "name": "csv-data-processor",
+  "version": "1.0.0",
+  "description": "A powerful Node.js CLI tool for processing, analyzing, and transforming CSV data with advanced filtering, aggregation, and export capabilities",
+  "main": "src/index.js",
+  "bin": {
+    "csv-processor": "./bin/csv-processor.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest",
+    "lint": "eslint src/",
+    "example": "node examples/basic-usage.js"
+  },
+  "keywords": [
+    "csv",
+    "data-processing",
+    "cli",
+    "data-analysis",
+    "etl",
+    "data-transformation",
+    "nodejs",
+    "csv-parser",
+    "data-tools",
+    "analytics"
+  ],
+  "author": "Aslam Ahamed <aslamahamed47@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/intruderfr/csv-data-processor.git"
+  },
+  "homepage": "https://github.com/intruderfr/csv-data-processor#readme",
+  "bugs": {
+    "url": "https://github.com/intruderfr/csv-data-processor/issues"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "csv-parser": "^3.0.0",
+    "csv-writer": "^1.6.0",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1",
+    "table": "^6.8.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "eslint": "^8.57.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
